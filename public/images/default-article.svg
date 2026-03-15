@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1792" height="1024" viewBox="0 0 1792 1024">
+  <rect width="1792" height="1024" fill="#0f172a"/>
+  <rect x="0" y="0" width="1792" height="1024" fill="url(#grad)" opacity="0.6"/>
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#0ea5e9;stop-opacity:0.2"/>
+    </linearGradient>
+  </defs>
+  <text x="896" y="480" font-family="monospace" font-size="64" fill="#34d399" text-anchor="middle" opacity="0.5">CYBERSAJT</text>
+  <text x="896" y="560" font-family="monospace" font-size="28" fill="#94a3b8" text-anchor="middle" opacity="0.4">OSINT &amp; Cybersecurity</text>
+</svg>
