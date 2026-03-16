@@ -4,7 +4,9 @@ import { useMotionValueEvent, useScroll, useSpring, useTransform } from "framer-
 import { useRef, useState } from "react";
 import AnimatedOrb from "./AnimatedOrb";
 import HeroSection from "./HeroSection";
+import CapabilitiesSection from "./CapabilitiesSection";
 import HowItWorksSection from "./HowItWorksSection";
+import PricingSection from "./PricingSection";
 import WorkflowSection from "./WorkflowSection";
 import FaqSection from "./FaqSection";
 import ContactForm from "./ContactForm";
@@ -60,6 +62,14 @@ export default function HomePage() {
 
         <section id="tjanster">
           <section id="workflow"><WorkflowSection /></section>
+        </section>
+
+        <section id="capabilities">
+          <CapabilitiesSection />
+        </section>
+
+        <section id="pricing">
+          <PricingSection />
         </section>
 
         <section id="faq">

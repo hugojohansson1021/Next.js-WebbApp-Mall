@@ -51,6 +51,9 @@ function MiniOrb() {
 
 const navItems = [
   { label: "Tjänster", href: "#tjanster", type: "scroll" as const },
+  { label: "Capabilities", href: "#capabilities", type: "scroll" as const },
+  { label: "Priser", href: "#pricing", type: "scroll" as const },
+  { label: "FAQ", href: "#faq", type: "scroll" as const },
   { label: "Artiklar", href: "/artiklar", type: "page" as const },
   { label: "Kontakta oss", href: "#contact", type: "scroll" as const },
 ];

@@ -70,8 +70,8 @@ const Navbar: React.FC = () => {
         <Link href="/" className="flex items-center space-x-2">
           <Image src="/logo_wolf.png" alt="Logo" width={45} height={45} />
           <div className="flex flex-col">
-            <span className="text-lg font-semibold text-white">Min Webbapp</span>
-            <span className="text-[10px] text-gray-400">Tagline här</span>
+            <span className="text-lg font-semibold text-white">TYR</span>
+            <span className="text-[10px] text-gray-400">Taglihvhvhne här</span>
           </div>
         </Link>
 

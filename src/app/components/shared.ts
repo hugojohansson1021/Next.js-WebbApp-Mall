@@ -9,7 +9,7 @@ export const glassBase =
 
 export const glassCard = `bg-white/[.44] ${glassBase} rounded-3xl p-7 max-lg:p-6`;
 
-export const sectionSpacing = "mb-[160px] max-lg:mb-[80px]";
+export const sectionSpacing = "mb-[320px] max-lg:mb-[160px]";
 
 export const sectionH2 =
   "mt-[10px] mb-0 text-[clamp(27px,3vw,40px)] text-[#191919] leading-[1.08]";
